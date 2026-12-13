@@ -1,52 +1,56 @@
-# Pulso Abierto - Módulo 3
+# Pulso Abierto - Módulo 4
 
 ## Descripción
 
-Aplicación web para consultar precios de criptomonedas en dólares mediante la API de CoinGecko.
+Aplicación web para consultar los precios de Bitcoin,
+Ethereum y Solana en dólares estadounidenses.
+
+## Funcionalidades
+
+- Consulta de precios mediante la API de CoinGecko.
+- Buscador de criptomonedas.
+- Visualización de detalles.
+- Gestión de favoritos con Zustand.
+- Persistencia de favoritos mediante localStorage.
+- Manejo de errores y reintentos.
+- Pruebas automatizadas.
 
 ## Tecnologías utilizadas
 
 - React
 - TypeScript
 - Vite
-- React Router
 - Zustand
+- React Router
 - Vitest
-- Testing Library
-
-## Funcionalidades
-
-- Consulta de Bitcoin, Ethereum y Solana.
-- Búsqueda de criptomonedas.
-- Navegación entre listado y detalle.
-- Gestión de favoritos.
-- Persistencia mediante localStorage.
-- Contador de favoritos.
-- Manejo de errores y reintentos.
-- Pruebas automatizadas.
+- Git y GitHub
+- Vercel
 
 ## Instalación
 
 npm install
 
-## Ejecutar la aplicación
+## Ejecución local
 
 npm run dev
 
-## Ejecutar las pruebas
+## Pruebas automatizadas
 
 npm test
 
-## Verificar la calidad del código
-
-npm run lint
-
-## Compilar el proyecto
+## Compilación
 
 npm run build
 
-## Evidencias
+## Repositorio GitHub
 
-Las capturas se encuentran en la carpeta capturas.
+https://github.com/lucas10-source/pulso-abierto
 
-El informe técnico del módulo 3 se incluye en formato Word.
+## Aplicación publicada
+
+https://pulso-abierto-iota.vercel.app
+
+## Despliegue
+
+La aplicación fue publicada en Vercel mediante
+la integración con GitHub.
