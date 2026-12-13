@@ -1,0 +1,40 @@
+#root {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px;
+  text-align: center;
+}
+
+h1 {
+  color: #38bdf8;
+  font-size: 36px;
+}
+
+.crypto-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.crypto-card {
+  background: #1e293b;
+  border-radius: 12px;
+  padding: 25px;
+  color: white;
+  border: 1px solid #334155;
+}
+
+.crypto-card h2 {
+  color: #38bdf8;
+}
+
+a {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
